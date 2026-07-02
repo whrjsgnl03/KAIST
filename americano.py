@@ -2,10 +2,10 @@ def solution(money: int) -> list[int]:
     # 아메리카노 한 잔에 5,500원
     # 최대 잔 수와 남는 돈을 리턴
     
-    price = 5500
+    americano_price = 5500
     
-    count = money // price
-    change = money % price
+    count = money // americano_price
+    change = money % americano_price
     
     return [count, change]
 
