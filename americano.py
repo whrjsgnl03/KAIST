@@ -7,8 +7,8 @@ def solution(money: int) -> list[int]:
     
     count, change = divmod(money, americano_price)
     
-    result = [count, change]
-    return result
+    answer = [count, change]
+    return answer
 
 # 문제 설명:
 # 머쓱이는 추운 날에도 아이스 아메리카노만 마십니다.
