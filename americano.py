@@ -3,9 +3,9 @@ def solution(money: int) -> list[int]:
     # 아메리카노 한 잔 가격은 5,500원
     # 최대 잔 수와 남는 돈을 리턴
     
-    americano_price = 5500
+    AMERICANO_PRICE = 5500
     
-    count, change = divmod(money, americano_price)
+    count, change = divmod(money, AMERICANO_PRICE)
     
     answer = [count, change]
     return answer
