@@ -4,8 +4,7 @@ def solution(money: int) -> list[int]:
     
     americano_price = 5500
     
-    count = money // americano_price
-    change = money % americano_price
+    count, change = divmod(money, americano_price)
     
     return [count, change]
 
